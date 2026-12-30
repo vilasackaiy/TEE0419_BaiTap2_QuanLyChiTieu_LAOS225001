@@ -187,11 +187,7 @@ Kết quả AI Studio tạo ra (đã kiểm tra khi mở ZIP):
 ### 3.1. Môi trường và clone mã nguồn
 
 - Máy: Windows, RAM 8 GB; **Android Studio 2026.2.3 Patch 1** (dùng sẵn JDK đi kèm — JetBrains Runtime), Android SDK Platform 36 & 37.0, Build-Tools 36.0.0 & 37.0.0.
-- Clone repo về máy:
-
-  ```bash
-  git clone https://github.com/vilasackaiy/TEE0419_BaiTap2_QuanLyChiTieu_LAOS225001
-  ```
+- Thư mục làm việc là bản clone của repo trên máy, tạo bằng `git clone https://github.com/vilasackaiy/TEE0419_BaiTap2_QuanLyChiTieu_LAOS225001`; sau khi push (Bước 2) thư mục này được mở trực tiếp trong Android Studio để đồng bộ và build.
 
 ### 3.2. Các vấn đề gặp phải khi build từ ZIP của AI Studio và cách xử lý
 
