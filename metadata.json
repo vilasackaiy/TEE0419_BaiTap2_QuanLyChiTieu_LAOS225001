@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Chi Tiêu",
+  "description": "Ứng dụng quản lý chi tiêu cá nhân dành cho sinh viên, giao diện tiếng Việt, hoạt động 100% offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

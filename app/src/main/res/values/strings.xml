@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Sổ Chi Tiêu</string>
+    <string name="app_subtitle">Quản lý chi tiêu sinh viên</string>
+    <string name="badge_offline">Offline</string>
+
+    <!-- Navigation -->
+    <string name="nav_overview">Tổng quan</string>
+    <string name="nav_statistics">Thống kê</string>
+
+    <!-- Common Actions -->
+    <string name="action_add_transaction">Thêm giao dịch</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_update">Cập nhật</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_edit">Sửa</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_clear_search">Xóa từ khóa tìm kiếm</string>
+    <string name="action_prev_month">Tháng trước</string>
+    <string name="action_next_month">Tháng sau</string>
+    <string name="action_current_month">Tháng này</string>
+    <string name="action_select_date">Chọn ngày giao dịch</string>
+    <string name="action_confirm_date">Chọn</string>
+
+    <!-- Summary Card -->
+    <string name="summary_balance">Số dư còn lại</string>
+    <string name="summary_income">Tổng thu nhập</string>
+    <string name="summary_expense">Tổng chi tiêu</string>
+    <string name="summary_spent_ratio">Đã chi %1$s thu nhập</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Tìm theo ghi chú hoặc hạng mục…</string>
+
+    <!-- Transaction Form -->
+    <string name="dialog_add_title">Thêm giao dịch mới</string>
+    <string name="dialog_edit_title">Chỉnh sửa giao dịch</string>
+    <string name="type_expense">Chi tiêu</string>
+    <string name="type_income">Thu nhập</string>
+    <string name="label_amount">Số tiền (VNĐ)</string>
+    <string name="placeholder_amount">Ví dụ: 45000</string>
+    <string name="label_category">Hạng mục</string>
+    <string name="label_note">Ghi chú (tùy chọn)</string>
+    <string name="placeholder_note">Ví dụ: Cơm trưa căng tin…</string>
+    <string name="label_date">Ngày giao dịch</string>
+    <string name="error_invalid_amount">Vui lòng nhập số tiền hợp lệ lớn hơn 0</string>
+    <string name="error_missing_category">Vui lòng chọn một hạng mục</string>
+
+    <!-- Delete Confirmation -->
+    <string name="delete_confirm_title">Xóa giao dịch này?</string>
+    <string name="delete_confirm_message">Bạn có chắc chắn muốn xóa khoản %1$s (%2$s)? Thao tác này không thể hoàn tác.</string>
+
+    <!-- Empty States -->
+    <string name="empty_month_title">Chưa có giao dịch trong tháng</string>
+    <string name="empty_month_desc">Chạm nút dấu (+) bên dưới để ghi lại khoản thu hoặc chi đầu tiên của bạn.</string>
+    <string name="empty_search_title">Không tìm thấy kết quả</string>
+    <string name="empty_search_desc">Không có giao dịch nào khớp với từ khóa “%1$s”.</string>
+    <string name="empty_stats_title">Chưa có khoản chi tiêu nào</string>
+    <string name="empty_stats_desc">Thêm các khoản chi tiêu trong tháng để xem biểu đồ phân bổ theo hạng mục.</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Thống kê</string>
+    <string name="stats_subtitle">Phân bổ chi tiêu theo tháng</string>
+    <string name="stats_total_expense">Tổng chi tiêu tháng</string>
+    <string name="stats_transaction_count">%1$d khoản chi</string>
+    <string name="stats_average_per_tx">Trung bình/khoản</string>
+    <string name="stats_top_category">Chi nhiều nhất</string>
+    <string name="stats_chart_title">Biểu đồ chi tiêu theo hạng mục</string>
+    <string name="stats_income_vs_expense">So sánh Thu – Chi</string>
+</resources>
